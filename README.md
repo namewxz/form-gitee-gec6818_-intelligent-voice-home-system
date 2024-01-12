@@ -13,6 +13,7 @@
 8. 以上功能除开使用类似平板的样式进行点击以外，还可以使用小管家——胡桃，进行语音控制。
 完整工程的演示：[GEC6818智能语音家居系统_原神篇](https://www.bilibili.com/video/BV1bg4y1U7n4/?spm_id_from=333.999.0.0)
 我的博客地址：http://t.csdnimg.cn/RlNDX
+
 #### 软件架构
 
 使用了模块化编程，相关功能，大家可以通过.c的文件名进行理解
@@ -28,21 +29,6 @@
 
 1.  使用的素材在外面的文件夹“使用素材”中，直接将文件夹中的素材移植开发板中和可执行文件在同一个目录下就可以
 2.  因为又语音通信，所以就会存在客户端与服务端，服务端的代码可进行参考，但是因为科大讯飞的离线语音只有90天的有效期，所以需要自己去申请，但是可以借鉴里面的代码
+3.  运行时需要在ubantu中运行服务端: ./a.out IP PORT
+4.  在编译整个工程时需要链接两个库 ：arm-linux-gcc *.c -lm -l pthread [-o 可执行文件的名字]
 
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
